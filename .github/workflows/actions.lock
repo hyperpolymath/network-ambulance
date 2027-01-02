@@ -8,7 +8,7 @@ workflows:
         - 'github/codeql-action@v4.39.5'
     '.github/workflows/distro-matrix.yml':
         - 'actions/checkout@v7.0.1'
-    '.github/workflows/guix-nix-policy.yml':
+    '.github/workflows/guix-policy.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/hypatia-scan.yml': []
     '.github/workflows/instant-sync.yml':
